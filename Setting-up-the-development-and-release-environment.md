@@ -7,15 +7,20 @@ This is where the actual source code for OpenSolver  is. In this sense it is som
 ## Getting Access
 
 You will need to be added as an 'editor' via your gmail address by the owner of the Google Scripts project. 
-To add someone, the owner of the project will need to:
+
+To add someone, the owner of the OpenSolver project will need to:
 
 - Open Google Scripts and navigate to 'My Projects':
 
+- Click on the right-hand side (the three dots) of the OpenSolver project. On the form that opens click 'Share Sheet + Script':
 
+- Enter the email for the person who would like access and set their access level - 'Viewer' or 'Editor'.
 
-
+You should now be able to view and edit the source code in Google Scripts as well as the example Sheets. 
 
 
 # Google Cloud Console
 
 Here, you can view information about the usage of OpenSolver, what errors users are experiencing and which OAuth scopes for various Google APIs have been approved for use.
+
+## Getting Access
