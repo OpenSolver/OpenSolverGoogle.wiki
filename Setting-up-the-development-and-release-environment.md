@@ -24,3 +24,15 @@ You should now be able to view and edit the source code in Google Scripts as wel
 Here, you can view information about the usage of OpenSolver, what errors users are experiencing and which OAuth scopes for various Google APIs have been approved for use.
 
 ## Getting Access
+
+Again, the owner of the project needs to add you, the new user/editor, via email address. The owner should:
+
+
+
+
+
+
+
+Once the owner has done this, you should receive an invite link which should direct you to the OpenSolver project on Google Cloud Console/Google Cloud Platform. 
+[Here](https://cloud.google.com/iam/docs/granting-changing-revoking-access#granting-console) is a useful link on how to add and remove users from the project on Google Cloud Platform.
+
