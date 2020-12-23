@@ -27,11 +27,11 @@ Here, you can view information about the usage of OpenSolver, what errors users 
 
 Again, the owner of the project needs to add you, the new user/editor, via email address. The owner should:
 
-
-
-
-
-
+- Open Google Cloud Console by typing in 'console.cloud.google.com' into the browser while signed into Google as the project owner.
+- Select 'OpenSolver' from the drop-down menu at the top left (Click on 'Select a project').
+- Click on 'IAM & Admin' on the left-hand sidebar.
+- A list of permissions should appear, including names and emails, of the various levels of access added users have.
+- Click on the top-left hand button '+ Add' to add users and set their level of access.
 
 Once the owner has done this, you should receive an invite link which should direct you to the OpenSolver project on Google Cloud Console/Google Cloud Platform. 
 [Here](https://cloud.google.com/iam/docs/granting-changing-revoking-access#granting-console) is a useful link on how to add and remove users from the project on Google Cloud Platform.
