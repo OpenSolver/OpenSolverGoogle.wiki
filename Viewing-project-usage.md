@@ -8,7 +8,7 @@ This shows the rate at which tokens are granted to users - i.e.: the rate at whi
 
 ## Google Workspace Marketplace SDK - Usage Dashboard
 This tracks the number of installs over time, for distinct domains, total users and individual users installing OpenSolver.
-Getting more information on these data can be viewed [here](https://developers.google.com/gsuite/marketplace/use-analytics).
+More information on these data can be found [here](https://developers.google.com/gsuite/marketplace/use-analytics).
 
 ![](http://opensolver.org/opensolverwordpress2/wp-content/uploads/2021/02/installcounts.png)
 
