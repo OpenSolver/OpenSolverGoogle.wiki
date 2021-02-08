@@ -1,9 +1,16 @@
 There are a number of ways to view how many people are using OpenSolver and what they are doing on it.
 
-# Google Cloud Platform - OAuth Consent Screen
+# Google Cloud Platform/Console
+## OAuth Consent Screen
 This shows the rate at which tokens are granted to users - i.e.: the rate at which users are allowing access to their spreadsheet by OpenSolver.
 
 ![Daily token grant rate](http://opensolver.org/opensolverwordpress2/wp-content/uploads/2021/02/tokengranting.png)
+
+## Google Workspace Marketplace SDK - Usage Dashboard
+This tracks the number of installs over time, for distinct domains, total users and individual users installing OpenSolver.
+Getting more information on these data can be viewed [here](https://developers.google.com/gsuite/marketplace/use-analytics).
+
+![](http://opensolver.org/opensolverwordpress2/wp-content/uploads/2021/02/installcounts.png)
 
 # Apps Script Project Details
 You can navigate to Apps Script project details by clicking on the 'information' icon as appearing at the right in the following screenshot:
